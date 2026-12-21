@@ -1,9 +1,9 @@
 @import url('https://cdn.jsdelivr.net/npm/@fontsource/marcellus@5/400.css');@import url('https://cdn.jsdelivr.net/npm/@fontsource/cinzel@5/400.css');
 .hda{container-type:inline-size;width:100%;max-width:506px;margin:0 auto;text-align:left}
 .hda *{box-sizing:border-box}
-.hda-l{position:relative;width:100%;aspect-ratio:506/3355;background:#1a120d url('fondo18.jpg') 0 0/100% 100% no-repeat;overflow:hidden;color:#e6dccb;font-family:'Gideon Roman',Georgia,serif;line-height:1.5}
+.hda-l{position:relative;width:100%;aspect-ratio:506/3355;background:#1a120d url('fondo19.jpg') 0 0/100% 100% no-repeat;overflow:hidden;color:#e6dccb;font-family:'Gideon Roman',Georgia,serif;line-height:1.5}
 .hda-k{position:absolute;opacity:0;width:1px;height:1px;left:50%;top:94.039%;margin:0}
-.hda-a,.hda-b{position:absolute;left:0;width:100%;background:url('nostos19.jpg') 0 0/100% auto no-repeat;pointer-events:none;opacity:0;transition:opacity .6s ease}
+.hda-a,.hda-b{position:absolute;left:0;width:100%;background:url('nostos20.jpg') 0 0/100% auto no-repeat;pointer-events:none;opacity:0;transition:opacity .6s ease}
 .hda-a{top:0;height:77.943%}
 .hda-b{top:77.943%;height:22.057%;background-position:0 100%}
 .hda-d{position:absolute;left:0;width:100%;top:4.262%;text-align:center;font-family:'Cinzel',serif;color:#f0cd86}
@@ -12,7 +12,7 @@
 .hda-t{position:absolute;transform:translateY(-50%);width:44.269%;font-family:'Marcellus','Gideon Roman',serif;font-size:max(12px,3.202cqw);line-height:1.55}
 .hda-r{text-align:right}
 .hda-n{position:absolute;width:38.735cqw;height:38.735cqw;border-radius:50%;display:block;outline:0;z-index:2}
-.hda-n::before{content:'';position:absolute;inset:0;border-radius:50%;background:url('nostos19.jpg') no-repeat;background-size:100cqw auto;opacity:0;transition:opacity .35s ease,filter .35s ease}
+.hda-n::before{content:'';position:absolute;inset:0;border-radius:50%;background:url('nostos20.jpg') no-repeat;background-size:100cqw auto;opacity:0;transition:opacity .35s ease,filter .35s ease}
 a.hda-n:hover::before,a.hda-n:focus-visible::before{opacity:1;filter:brightness(1.18) saturate(1.1)}
 a.hda-n{transition:box-shadow .35s ease}
 a.hda-n:hover,a.hda-n:focus-visible{box-shadow:0 0 5.138cqw 0.791cqw rgba(255,184,80,.45)}
