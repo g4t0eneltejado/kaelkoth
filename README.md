@@ -7,7 +7,7 @@ Codes para Leyendas de Kaelkoth, por g4t0.
 Regalo para Aurelia de Tárraco. Ocho monedas, una por tema; la cadena se rompe en el mar y, al tocar el agua, una ola la devuelve unida a la moneda NOSTOS.
 
 - `code-foro.txt`: el code para pegar en el post. Va en una sola línea a propósito, porque el foro convierte los saltos en `<br>`. Las frases se pueden cambiar ahí mismo.
-- `regalo19.css`, `fondo17.jpg`, `nostos18.jpg`, `ola.webp`: estilos y arte. El code los carga desde la rama `main` por jsDelivr; no cambies nombres ni carpeta, y no pongas el repo en privado.
+- `regalo20.css`, `fondo18.jpg`, `nostos19.jpg`, `ola.webp`: estilos y arte. El code los carga desde la rama `main` por jsDelivr; no cambies nombres ni carpeta, y no pongas el repo en privado.
 - `index.html`: vista previa.
 
 ### Monedas
